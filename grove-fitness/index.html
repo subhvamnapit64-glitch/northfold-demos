@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grove Fitness Club &amp; Spa — Boise, ID</title>
+<meta name="description" content="A full club on the fifth floor above the Grove Hotel: lap pool, sauna, steam room, cold plunge, weights, classes, personal training and a spa, with parking validated underneath.">
+<style>:root{--ink:#111;--acc:#c9772e;--paper:#f8f6f2;--line:rgba(0,0,0,.13);--muted:#57544f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;letter-spacing:-.012em;line-height:1.06;margin:0}
+h1{font-size:clamp(2.25rem,7.2vw,4.5rem)}
+h2{font-size:clamp(1.55rem,4.3vw,2.6rem);line-height:1.12}
+h3{font-size:1.1rem;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+.eyebrow{font-size:.71rem;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);font-weight:700;margin:0 0 .9rem}
+header{position:sticky;top:0;z-index:20;background:rgba(248,246,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:1rem;font-weight:600;line-height:1.15}
+.brand small{display:block;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:.15rem}
+.tel{font-weight:700;text-decoration:none;font-size:.93rem;border-bottom:2px solid var(--acc);padding-bottom:2px;white-space:nowrap}
+.hero{padding:clamp(2.4rem,6.6vw,5rem) 0 clamp(1.9rem,4.6vw,3.2rem)}
+.lede{max-width:36ch;font-size:clamp(1rem,2.4vw,1.22rem);color:#33312e;margin-top:1.05rem}
+.rule{height:3px;width:64px;background:var(--acc);margin:1.5rem 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;padding:.9rem 1.3rem;border-radius:2px;text-decoration:none;font-weight:650;font-size:.94rem;border:1.5px solid var(--ink);transition:transform .18s ease,opacity .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1rem 0}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem 1.3rem;margin:0;padding:0;font-size:.88rem}
+.strip li{display:flex;gap:.5rem;align-items:baseline}
+.strip li:before{content:"";width:6px;height:6px;background:var(--acc);flex:0 0 auto}
+section{padding:clamp(2.4rem,5.6vw,4.4rem) 0}
+.head{margin-bottom:1.9rem}
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--paper);padding:1.35rem 1.25rem}
+.card .num{font-size:.7rem;letter-spacing:.16em;color:var(--acc);font-weight:700}
+.card h3{margin:.4rem 0 .35rem}
+.card p{color:var(--muted);font-size:.94rem}
+.split{display:grid;gap:2rem}
+dl{display:grid;gap:1.05rem;margin:0}
+.fact{border-top:1px solid var(--line);padding-top:.85rem}
+.fact dt{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.15rem;font-weight:700}
+.fact dd{margin:0;font-size:1.02rem;font-weight:650}
+.fact dd.soft{font-weight:500;word-break:break-word}
+.close{background:var(--ink);color:var(--paper)}
+.close .eyebrow{color:var(--acc)}
+.close .btn.solid{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+footer{padding:1.5rem 0 6.2rem;font-size:.79rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .credit{margin-top:.45rem}
+.mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:.55rem;padding:.55rem .7rem;background:rgba(248,246,242,.98);border-top:1px solid var(--line)}
+.mobile-cta a{flex:1;text-align:center;padding:.85rem .5rem;text-decoration:none;font-weight:700;font-size:.9rem;border-radius:2px}
+.mobile-cta .call{background:var(--ink);color:var(--paper)}
+.mobile-cta .ask{border:1.5px solid var(--ink)}
+html.js [data-r]{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+html.js [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.js [data-r]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (min-width:720px){
+.strip ul{grid-template-columns:repeat(4,1fr)}
+.grid{grid-template-columns:repeat(2,1fr)}
+.split{grid-template-columns:1.12fr .88fr;gap:3.4rem;align-items:start}
+.mobile-cta{display:none}
+footer{padding-bottom:2.4rem}
+}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body style="--ink:#101820;--acc:#3fa9a0">
+<header><div class="wrap bar">
+  <div class="brand">Grove Fitness Club &amp; Spa<small>Boise, ID</small></div>
+  <a class="tel" href="tel:2085144434">(208) 514-4434</a>
+</div></header>
+
+<div class="wrap hero">
+  <p class="eyebrow">gym · Boise, ID</p>
+  <h1>Downtown Boise&#x27;s gym, pool and spa</h1>
+  <p class="lede">A full club on the fifth floor above the Grove Hotel: lap pool, sauna, steam room, cold plunge, weights, classes, personal training and a spa, with parking validated underneath.</p>
+  <div class="actions">
+    <a class="btn solid" href="tel:2085144434">Call (208) 514-4434</a>
+    <a class="btn ghost" href="#contact">Get in touch</a>
+  </div>
+  <div class="rule"></div>
+</div>
+
+<div class="strip"><div class="wrap"><ul><li data-r>Pool, sauna, steam and cold plunge</li>
+<li data-r>Downtown at 245 S. Capitol Blvd</li>
+<li data-r>Parking validated for members</li>
+<li data-r>Classes and personal training</li></ul></div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head" data-r><p class="eyebrow">What we do</p><h2>Straightforward work, done properly</h2></div>
+  <div class="grid"><article class="card" data-r><span class="num">01</span><h3>The pool</h3><p>Lap pool, jacuzzi, dry sauna, steam room and cold plunge.</p></article>
+<article class="card" data-r><span class="num">02</span><h3>Weights &amp; cardio</h3><p>Free weights, machines and cardio, never crowded at 6am.</p></article>
+<article class="card" data-r><span class="num">03</span><h3>Group classes</h3><p>Studio classes on a real timetable.</p></article>
+<article class="card" data-r><span class="num">04</span><h3>Personal training</h3><p>One-to-one, programmed for what you actually want.</p></article>
+<article class="card" data-r><span class="num">05</span><h3>The spa</h3><p>Massage and aesthetic services on the same floor.</p></article>
+<article class="card" data-r><span class="num">06</span><h3>Parking</h3><p>Two hours validated per workout in the garage below.</p></article></div>
+</div></section>
+
+<section id="contact"><div class="wrap split">
+  <div data-r>
+    <p class="eyebrow">Visit or call</p>
+    <h2>Grove Fitness is here when you need us</h2>
+    <p style="margin-top:1rem;color:var(--muted);max-width:38ch">The fastest way to get an answer is a phone call. Tell us what you need and we will tell you honestly what it takes.</p>
+  </div>
+  <dl data-r>
+    <div class="fact"><dt>Phone</dt><dd><a href="tel:2085144434" style="text-decoration:none">(208) 514-4434</a></dd></div>
+    <div class="fact"><dt>Address</dt><dd>245 S. Capitol Blvd, 5th floor, Boise, ID 83702</dd></div>
+    <div class="fact"><dt>Hours</dt><dd>Mon–Fri 5am–10pm, Sat–Sun 8am–10pm</dd></div>
+    
+  </dl>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <p class="eyebrow">Boise, ID</p>
+  <h2 style="max-width:22ch">Ready when you are.</h2>
+  <div class="actions"><a class="btn solid" href="tel:2085144434">(208) 514-4434</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Grove Fitness Club &amp; Spa · Boise, ID · 245 S. Capitol Blvd, 5th floor, Boise, ID 83702</div>
+  <div class="credit">Concept site by Subhvam, Northfold Web.</div>
+</div></footer>
+
+<div class="mobile-cta">
+  <a class="call" href="tel:2085144434">Call</a>
+  <a class="ask" href="#contact">Get in touch</a>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, els=[].slice.call(document.querySelectorAll('[data-r]'));
+  function all(){els.forEach(function(e){e.classList.add('in')})}
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){all();return}
+  root.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  els.forEach(function(e){io.observe(e)});
+  setTimeout(all,1200);
+})();
+</script>
+</body>
+</html>
